@@ -5,7 +5,16 @@
   <link>https://nihirshah12.github.io/polymath/</link>
   <description>A daily journal of history and philosophy.</description>
   <language>en-in</language>
-  <lastBuildDate>Sat, 05 Dec 2026 09:45:30 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 10:42:49 +0000</lastBuildDate>
+  
+  <item>
+    <title>The Fire, the Storm, and the Open Sky</title>
+    <link>https://nihirshah12.github.io/polymath/dispatches/early-vedic-day-4.html</link>
+    <guid isPermaLink="false">polymath-early-vedic-day-4</guid>
+    <pubDate>Sat, 05 Dec 2026 16:12:46 +0530</pubDate>
+    <category>History</category>
+    <description>How early Vedic communities worshipped powerful natural forces through sacrificial fire without temples or idols.</description>
+  </item>
   
   <item>
     <title>Cows, Clans, and Consensus in Early Vedic India</title>
@@ -266,15 +275,6 @@
     <pubDate>Sat, 07 Nov 2026 18:39:29 +0530</pubDate>
     <category>Philosophy</category>
     <description>Marcus Aurelius wrote not for posterity but to discipline his own soul through the rational architecture of the cosmos.</description>
-  </item>
-  
-  <item>
-    <title>The Reluctant Sovereign: Duty, Plague, and War in Antonine Rome</title>
-    <link>https://nihirshah12.github.io/polymath/dispatches/marcus-aurelius-day-1.html</link>
-    <guid isPermaLink="false">polymath-marcus-aurelius-day-1</guid>
-    <pubDate>Sat, 07 Nov 2026 18:39:28 +0530</pubDate>
-    <category>Philosophy</category>
-    <description>How Marcus Aurelius forged enduring Stoic wisdom amidst devastating pestilence and border warfare on the Danube frontier.</description>
   </item>
   
 </channel>
