@@ -5,7 +5,16 @@
   <link>https://nihirshah12.github.io/polymath/</link>
   <description>A daily journal of history and philosophy.</description>
   <language>en-in</language>
-  <lastBuildDate>Mon, 07 Dec 2026 10:30:32 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 11:34:12 +0000</lastBuildDate>
+  
+  <item>
+    <title>When Titans Clash: Carl Jung and the Break with Freud</title>
+    <link>https://nihirshah12.github.io/polymath/dispatches/carl-jung-day-1.html</link>
+    <guid isPermaLink="false">polymath-carl-jung-day-1</guid>
+    <pubDate>Mon, 07 Dec 2026 17:04:08 +0530</pubDate>
+    <category>Philosophy</category>
+    <description>How a Swiss psychiatrist’s pioneering clinical experiments sparked an intense alliance with Sigmund Freud that ultimately collapsed over the nature of the human mind.</description>
+  </item>
   
   <item>
     <title>Where Did the Early Vedic Peoples Come From?</title>
@@ -266,15 +275,6 @@
     <pubDate>Sat, 07 Nov 2026 18:47:14 +0530</pubDate>
     <category>Philosophy</category>
     <description>Examining the gap between Marcus Aurelius&#39;s philosophical ideals, his imperial realities, and his turbulent modern afterlife.</description>
-  </item>
-  
-  <item>
-    <title>The Architecture of the Self: Marcus Aurelius and Stoic Spiritual Exercises</title>
-    <link>https://nihirshah12.github.io/polymath/dispatches/marcus-aurelius-day-3.html</link>
-    <guid isPermaLink="false">polymath-marcus-aurelius-day-3</guid>
-    <pubDate>Sat, 07 Nov 2026 18:39:30 +0530</pubDate>
-    <category>Philosophy</category>
-    <description>How a Roman emperor used rigorous mental disciplines to protect his ruling faculty and serve the common good amidst war and plague.</description>
   </item>
   
 </channel>
