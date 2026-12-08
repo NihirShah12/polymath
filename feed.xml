@@ -5,7 +5,16 @@
   <link>https://nihirshah12.github.io/polymath/</link>
   <description>A daily journal of history and philosophy.</description>
   <language>en-in</language>
-  <lastBuildDate>Tue, 08 Dec 2026 11:59:47 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 13:14:06 +0000</lastBuildDate>
+  
+  <item>
+    <title>Beyond Personal Memory: Carl Jung’s Collective Unconscious</title>
+    <link>https://nihirshah12.github.io/polymath/dispatches/carl-jung-day-2.html</link>
+    <guid isPermaLink="false">polymath-carl-jung-day-2</guid>
+    <pubDate>Tue, 08 Dec 2026 18:44:01 +0530</pubDate>
+    <category>Philosophy</category>
+    <description>Carl Jung proposed that beneath our personal memories lies a deeper, shared human mind shaped by universal patterns called archetypes.</description>
+  </item>
   
   <item>
     <title>When Titans Clash: Carl Jung and the Break with Freud</title>
@@ -266,15 +275,6 @@
     <pubDate>Sun, 08 Nov 2026 14:29:50 +0530</pubDate>
     <category>History</category>
     <description>Before kings, inscriptions, and sacred hymns, material stones and buried isotopes establish the chronological architecture of the Indian subcontinent.</description>
-  </item>
-  
-  <item>
-    <title>The Shadow of the Purple: Criticisms, Legacy, and Modern Stoicism</title>
-    <link>https://nihirshah12.github.io/polymath/dispatches/marcus-aurelius-day-4.html</link>
-    <guid isPermaLink="false">polymath-marcus-aurelius-day-4</guid>
-    <pubDate>Sat, 07 Nov 2026 18:47:14 +0530</pubDate>
-    <category>Philosophy</category>
-    <description>Examining the gap between Marcus Aurelius&#39;s philosophical ideals, his imperial realities, and his turbulent modern afterlife.</description>
   </item>
   
 </channel>
