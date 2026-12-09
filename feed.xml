@@ -5,7 +5,16 @@
   <link>https://nihirshah12.github.io/polymath/</link>
   <description>A daily journal of history and philosophy.</description>
   <language>en-in</language>
-  <lastBuildDate>Wed, 09 Dec 2026 13:35:50 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 14:53:34 +0000</lastBuildDate>
+  
+  <item>
+    <title>Inside Jung’s Mind: The Four Keys to Your Psyche</title>
+    <link>https://nihirshah12.github.io/polymath/dispatches/carl-jung-day-3.html</link>
+    <guid isPermaLink="false">polymath-carl-jung-day-3</guid>
+    <pubDate>Wed, 09 Dec 2026 20:23:30 +0530</pubDate>
+    <category>Philosophy</category>
+    <description>Carl Jung mapped the human soul into four distinct components that dictate how we present, hide, and balance ourselves.</description>
+  </item>
   
   <item>
     <title>Beyond Personal Memory: Carl Jung’s Collective Unconscious</title>
@@ -266,15 +275,6 @@
     <pubDate>Mon, 09 Nov 2026 15:19:43 +0530</pubDate>
     <category>History</category>
     <description>How seven hundred sandstone shelters in central India preserved a hundred-thousand-year ledger of human technology, art, and spiritual consciousness.</description>
-  </item>
-  
-  <item>
-    <title>Reading the Silent Earth: How Archaeologists Date and Interpret Prehistoric India</title>
-    <link>https://nihirshah12.github.io/polymath/dispatches/prehistoric-india-day-1.html</link>
-    <guid isPermaLink="false">polymath-prehistoric-india-day-1</guid>
-    <pubDate>Sun, 08 Nov 2026 14:29:50 +0530</pubDate>
-    <category>History</category>
-    <description>Before kings, inscriptions, and sacred hymns, material stones and buried isotopes establish the chronological architecture of the Indian subcontinent.</description>
   </item>
   
 </channel>
