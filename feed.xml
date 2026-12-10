@@ -5,7 +5,16 @@
   <link>https://nihirshah12.github.io/polymath/</link>
   <description>A daily journal of history and philosophy.</description>
   <language>en-in</language>
-  <lastBuildDate>Thu, 10 Dec 2026 17:59:49 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 20:48:32 +0000</lastBuildDate>
+  
+  <item>
+    <title>Beyond MBTI: What Carl Jung Really Meant by Types</title>
+    <link>https://nihirshah12.github.io/polymath/dispatches/carl-jung-day-5.html</link>
+    <guid isPermaLink="false">polymath-carl-jung-day-5</guid>
+    <pubDate>Fri, 11 Dec 2026 02:18:28 +0530</pubDate>
+    <category>Philosophy</category>
+    <description>Carl Jung created introversion and extraversion to understand human misunderstandings, but pop psychology turned his fluid map into rigid boxes.</description>
+  </item>
   
   <item>
     <title>The Afternoon of Life: Carl Jung on Becoming Whole</title>
@@ -266,15 +275,6 @@
     <pubDate>Wed, 11 Nov 2026 14:56:59 +0530</pubDate>
     <category>History</category>
     <description>Beyond the shadow of the Indus cities, farming communities across Rajasthan, Malwa, and the Deccan forged an enduring rural order in painted clay and hammered copper.</description>
-  </item>
-  
-  <item>
-    <title>The Sedentary Revolution: How Mehrgarh Anchored Ancient South Asia</title>
-    <link>https://nihirshah12.github.io/polymath/dispatches/prehistoric-india-day-3.html</link>
-    <guid isPermaLink="false">polymath-prehistoric-india-day-3</guid>
-    <pubDate>Tue, 10 Nov 2026 15:21:05 +0530</pubDate>
-    <category>History</category>
-    <description>At the foot of the Bolan Pass, seven thousand years ago, early South Asians abandoned mobile foraging to build mud-brick granaries, domesticate Zebu cattle, and pave the way for urban civilization.</description>
   </item>
   
 </channel>
