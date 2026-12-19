@@ -5,7 +5,16 @@
   <link>https://nihirshah12.github.io/polymath/</link>
   <description>A daily journal of history and philosophy.</description>
   <language>en-in</language>
-  <lastBuildDate>Sat, 19 Dec 2026 06:56:04 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 07:55:29 +0000</lastBuildDate>
+  
+  <item>
+    <title>From Harlem Pulpit to Parisian Exile: James Baldwin&#39;s Journey</title>
+    <link>https://nihirshah12.github.io/polymath/dispatches/james-baldwin-day-1.html</link>
+    <guid isPermaLink="false">polymath-james-baldwin-day-1</guid>
+    <pubDate>Sat, 19 Dec 2026 13:25:23 +0530</pubDate>
+    <category>Philosophy</category>
+    <description>How a teenage preacher fled American terror to become the twentieth century&#39;s most piercing witness.</description>
+  </item>
   
   <item>
     <title>The Debating Sages and the Closing Door</title>
@@ -266,15 +275,6 @@
     <pubDate>Thu, 19 Nov 2026 15:51:45 +0530</pubDate>
     <category>History</category>
     <description>Today we explore how Indus builders engineered a vast, uniform civilisation through identical bricks, sophisticated sewers, and precise weights.</description>
-  </item>
-  
-  <item>
-    <title>A Continental Grid: Inside the Five Harappan Mega-Cities</title>
-    <link>https://nihirshah12.github.io/polymath/dispatches/indus-valley-day-2.html</link>
-    <guid isPermaLink="false">polymath-indus-valley-day-2</guid>
-    <pubDate>Wed, 18 Nov 2026 15:40:53 +0530</pubDate>
-    <category>History</category>
-    <description>A journey across the vast urban network of the Bronze Age Indus Valley, from Punjab to Gujarat and Haryana.</description>
   </item>
   
 </channel>
