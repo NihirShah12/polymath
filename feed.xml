@@ -5,7 +5,16 @@
   <link>https://nihirshah12.github.io/polymath/</link>
   <description>A daily journal of history and philosophy.</description>
   <language>en-in</language>
-  <lastBuildDate>Tue, 22 Dec 2026 08:06:32 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 08:54:56 +0000</lastBuildDate>
+  
+  <item>
+    <title>The Pulpit and the Paris Room: Baldwin on Identity</title>
+    <link>https://nihirshah12.github.io/polymath/dispatches/james-baldwin-day-4.html</link>
+    <guid isPermaLink="false">polymath-james-baldwin-day-4</guid>
+    <pubDate>Tue, 22 Dec 2026 14:24:50 +0530</pubDate>
+    <category>Philosophy</category>
+    <description>James Baldwin used fiction to dismantle the comforting lies of religion and conventional morality.</description>
+  </item>
   
   <item>
     <title>The Trap of Innocence and the Fire of Love</title>
@@ -266,15 +275,6 @@
     <pubDate>Sun, 22 Nov 2026 15:16:41 +0530</pubDate>
     <category>History</category>
     <description>Sorting hard archaeological data from modern theological speculation across the silent cities of the Indus.</description>
-  </item>
-  
-  <item>
-    <title>Voices in Stone: Cracking the Silence of Indus Seals</title>
-    <link>https://nihirshah12.github.io/polymath/dispatches/indus-valley-day-5.html</link>
-    <guid isPermaLink="false">polymath-indus-valley-day-5</guid>
-    <pubDate>Sat, 21 Nov 2026 15:20:21 +0530</pubDate>
-    <category>History</category>
-    <description>How thousands of carved soapstone seals preserve the symbols, commerce, and silent artistic imagination of the ancient Indus world.</description>
   </item>
   
 </channel>
